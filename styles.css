@@ -1,10 +1,10 @@
 .encabezado_titulo {
-    font-size:2rem;
+    font-size:4rem;
     font-weight: bold;
-    color: red;
+    color: rgb(0, 255, 55);
     margin-bottom: 0.5rem;
 }
 .encabezado_parrafo {
     font-size:1.2rem;
-    color: hwb(28 4% 15%);
+    color: lab(47.01% 73.95 4.55);
 }
